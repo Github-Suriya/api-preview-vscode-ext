@@ -1,5 +1,8 @@
 # API Preview for VS Code
 
+[![CI](https://github.com/Github-Suriya/api-preview-vscode-ext/actions/workflows/ci.yml/badge.svg)](https://github.com/Github-Suriya/api-preview-vscode-ext/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 **API Preview** is a lightweight, integrated REST API client for Visual Studio Code. Test HTTP requests, inspect JSON responses, and manage your API history without leaving your editor.
 
 ![API Preview Screenshot](media/screenshot.png)
